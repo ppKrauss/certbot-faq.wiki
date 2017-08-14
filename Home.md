@@ -7,3 +7,6 @@ Lembretes:
 * Cenários genéricos e específicos... Básicos por exemplo em https://certbot.eff.org/#ubuntuxenial-nginx
 * Discussão do Fast-Guide: https://github.com/certbot/certbot/issues/4961
 * Opção de renderização: https://github.com/okfn-brasil/miniguias = http://www.mkdocs.org/about/release-notes/
+
+* Pensar numa "ontologia" ou tesauro de termos mais utilizados para descrever situações ou sinônimos de comandos.
+
